@@ -1,0 +1,9 @@
+{
+  "name": "resume-page-studio",
+  "version": "1.0.0",
+  "description": "Standardized A4 Resume Page Builder matching the yellow-and-charcoal two-column format",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

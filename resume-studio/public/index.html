@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ResumeCraft — Best Professional Resume in 5 Min</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,700;1,400&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-view="home">
+  <!-- ==================== MAIN SITE NAVBAR ==================== -->
+  <header class="site-nav no-print" id="siteNav">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand" data-nav="/">
+        <span class="brand-badge"></span>
+        <div>
+          <strong>ResumeCraft</strong>
+          <span>5-Min A4 Resume Builder</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="/" class="nav-link" data-nav="/">Home</a>
+        <a href="/templates" class="nav-link" data-nav="/templates">All 20 Templates</a>
+        <a href="/#about-website" class="nav-link" id="navHowItWorks">About Website</a>
+        <button type="button" class="nav-link nav-btn-link" id="btnSavedList">
+          Saved Resumes (<span id="savedCount">0</span>)
+        </button>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="btnNavChoose">Choose Template</button>
+        <a href="/login" class="btn btn-outline-light btn-sm" id="btnNavLogin" data-nav="/login">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== VIEW 1: SIMPLE & CLEAR FIRST PAGE ==================== -->
+  <main class="landing-page no-print" id="viewHome">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-pill">
+            <span class="pill-dot"></span>
+            <span>Make your resume in 5 min &bull; No Login Required</span>
+          </div>
+          <h1 class="hero-title">Best Professional Resume</h1>
+          <p class="hero-subtitle">
+            Create your clean, recruiter-ready A4 resume page in 5 minutes without signing up. Choose from 20 professional resume templates, enter your details, and get an instant A4 page ready to download or share.
+          </p>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary btn-hero" id="btnHeroChoose">
+              Choose Template &rarr;
+            </button>
+          </div>
+
+          <div class="hero-trust">
+            <span>&#10003; No Login Needed</span>
+            <span>&#10003; 20 Professional Templates</span>
+            <span>&#10003; Ready A4 Sheet PDF</span>
+          </div>
+        </div>
+
+        <!-- Resume Visual Right Next to Hero Copy -->
+        <div class="hero-visual">
+          <div class="hero-visual-badge">Make your resume in 5 min</div>
+          <div class="mini-resume-frame hero-mini" id="heroMiniPreview"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Professional Resumes on First Page -->
+    <section class="showcase-section">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="eyebrow">20 Professional Templates</span>
+          <h2>Preview Professional Resumes</h2>
+          <p>
+            Pick any professional layout below or click <strong>Choose Template</strong> to explore all 20 designs and start right away &mdash; no login required.
+          </p>
+        </div>
+
+        <div class="showcase-grid" id="showcaseGrid"></div>
+
+        <div class="showcase-cta">
+          <button type="button" class="btn btn-primary btn-hero" id="btnShowcaseChoose">
+            Choose Template (See All 20) &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About This Website (Lower First Page) -->
+    <section class="about-section" id="about-website">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="eyebrow">About This Website</span>
+          <h2>Simple, Fast &amp; Easy to Understand</h2>
+          <p>
+            Everything is built so anyone can create a polished resume in 5 minutes without creating an account or struggling with formatting.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="info-card">
+            <div class="step-num">1</div>
+            <h3>Choose Template</h3>
+            <p>Click <strong>Choose Template</strong> and pick from 20 clean, professional A4 resume formats.</p>
+          </div>
+          <div class="info-card">
+            <div class="step-num">2</div>
+            <h3>Enter Details Without Login</h3>
+            <p>No login interface blocks you. Fill your name, contact, photo, skills, education &amp; experience freely.</p>
+          </div>
+          <div class="info-card">
+            <div class="step-num">3</div>
+            <h3>Get Your A4 Resume Page</h3>
+            <p>Click save to open your clean A4 resume page &mdash; print it, save as PDF, or share the link.</p>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <strong>Make Your Resume in 5 Min</strong>
+            <p>Live A4 preview updates instantly as you type so you finish in minutes.</p>
+          </div>
+          <div class="feature-box">
+            <strong>Bina Login Ke Resume Banayein</strong>
+            <p>Login option bilkul alag hai &mdash; bina login kiye bhi aapka poora resume ready ho jata hai.</p>
+          </div>
+          <div class="feature-box">
+            <strong>20 Clean A4 Templates</strong>
+            <p>Modern, classic, minimal, creative &amp; student-friendly layouts all sized for A4 sheets.</p>
+          </div>
+          <div class="feature-box">
+            <strong>Instant Print &amp; Share</strong>
+            <p>Har resume ko apna unique <code>/r/...</code> A4 page URL aur exact print-ready PDF milta hai.</p>
+          </div>
+        </div>
+
+        <div class="bottom-cta-banner">
+          <div>
+            <h3>Make your resume in 5 min</h3>
+            <p>Choose your favorite template right now &mdash; zero sign-up needed.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-hero" id="btnBottomChoose">
+            Choose Template &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span><strong>ResumeCraft</strong> &mdash; Best Professional Resume Builder</span>
+        <div class="footer-links">
+          <a href="/" data-nav="/">Home</a>
+          <a href="/templates" data-nav="/templates">All 20 Templates</a>
+          <a href="/login" data-nav="/login">Login</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================== VIEW 2: ALL 20 TEMPLATES GALLERY (/templates) ==================== -->
+  <main class="templates-page no-print" id="viewTemplates" hidden>
+    <div class="container">
+      <div class="page-top-row">
+        <div>
+          <span class="eyebrow">20 Designs Ready</span>
+          <h2>Choose a Resume Template</h2>
+          <p class="hint-lg">Click <strong>Use Template</strong> on any design below. Enter your details and get your ready A4 resume page in 5 minutes.</p>
+        </div>
+        <div class="page-top-actions">
+          <a href="/" class="btn btn-ghost" data-nav="/">&larr; Back to Home</a>
+        </div>
+      </div>
+
+      <div class="templates-grid" id="templatesGrid"></div>
+    </div>
+  </main>
+
+  <!-- ==================== VIEW 3: SEPARATE LOGIN PAGE (/login) ==================== -->
+  <main class="login-page no-print" id="viewLogin" hidden>
+    <div class="login-card">
+      <div class="login-head">
+        <span class="brand-badge"></span>
+        <div>
+          <h2>Account Login</h2>
+          <p>Optional sign-in &mdash; separate from the resume builder.</p>
+        </div>
+      </div>
+
+      <div class="login-notice">
+        <strong>Bina Login Ke Resume Banayein!</strong>
+        You do NOT need to log in to choose templates, fill details, or download your A4 PDF.
+      </div>
+
+      <form id="loginForm" autocomplete="on">
+        <div class="field">
+          <label for="loginEmail">Email Address</label>
+          <input type="email" id="loginEmail" placeholder="you@example.com" required />
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="Enter password" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg">Sign In</button>
+      </form>
+
+      <div class="login-footer">
+        <button type="button" class="btn btn-secondary btn-lg" id="btnContinueGuest">
+          Continue Without Login &rarr;
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== WORKSPACE: RESUME DETAILS FORM + LIVE A4 PREVIEW ==================== -->
+  <div class="studio-subbar no-print" id="studioSubbar" hidden>
+    <div class="studio-subbar-inner">
+      <div class="subbar-left">
+        <button type="button" class="btn btn-ghost btn-sm" id="btnSubBack">&larr; All Templates</button>
+        <div class="mode-tabs" role="tablist">
+          <button type="button" class="tab-btn active" id="btnTabFullBuilder">Fill Details</button>
+          <button type="button" class="tab-btn" id="btnTabPreviewPage">A4 Resume Page</button>
+        </div>
+      </div>
+      <div class="subbar-right">
+        <label class="tpl-switcher-label">
+          <span>Template:</span>
+          <select id="templateSelect" class="tpl-select"></select>
+        </label>
+        <button type="button" class="btn btn-ghost btn-sm" id="btnLoadSample">Sample</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btnClearForm">Clear</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnCreatePage">Save &amp; Open A4 Page</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Switcher -->
+  <div class="mobile-switcher no-print" id="mobileSwitcher" hidden>
+    <button type="button" class="mobile-tab active" data-pane="form">1. Enter Details</button>
+    <button type="button" class="mobile-tab" data-pane="preview">2. Live A4 Preview</button>
+  </div>
+
+  <!-- Dedicated Sticky Bar when viewing Standalone A4 Resume Page Mode -->
+  <div class="resume-page-bar no-print" id="resumePageBar" hidden>
+    <div class="page-bar-inner">
+      <span class="page-bar-title" id="pageBarTitle">Ready A4 Resume Page</span>
+      <div class="page-bar-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="btnPageHome">Home</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btnPageTemplates">Templates</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="btnPageEdit">Update Details</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="btnPageCopy">Copy Page Link</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnPagePrint">Download PDF / Print</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="workspace" id="builderWorkspace" hidden>
+    <!-- Left Panel: Resume Details Form -->
+    <section class="editor-pane no-print" id="editorPane">
+      <form id="resumeForm" autocomplete="off">
+        <div class="form-card">
+          <div class="card-head">
+            <h2>1. Header, Bio &amp; Photo</h2>
+            <span class="card-tag">Required</span>
+          </div>
+
+          <div class="photo-uploader">
+            <div class="photo-thumb" id="photoThumbPreview">
+              <img id="thumbImg" alt="Preview" />
+              <span class="thumb-placeholder" id="thumbPlaceholder">No Photo</span>
+            </div>
+            <div class="photo-controls">
+              <label class="btn btn-secondary btn-sm file-label">
+                Upload Portrait Photo
+                <input type="file" id="photoInput" accept="image/*" hidden />
+              </label>
+              <button type="button" class="btn btn-ghost btn-sm" id="btnRemovePhoto">Remove</button>
+              <p class="hint">Adjust zoom and vertical position to frame your photo cleanly.</p>
+              <div class="sliders-row">
+                <label>
+                  Zoom <span id="zoomVal">100%</span>
+                  <input type="range" id="photoZoom" min="80" max="200" value="100" />
+                </label>
+                <label>
+                  Vertical <span id="posYVal">0px</span>
+                  <input type="range" id="photoPosY" min="-80" max="80" value="0" />
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" placeholder="e.g. Muhammad Musthak" />
+            </div>
+            <div class="field">
+              <label for="jobTitle">Role / Headline</label>
+              <input type="text" id="jobTitle" placeholder="e.g. Graphic Designer" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="aboutMe">About Me / Profile Summary</label>
+            <textarea id="aboutMe" rows="2" placeholder="Brief summary shown in templates with Profile / About Me..."></textarea>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <div class="card-head">
+            <h2>2. Contact Details</h2>
+          </div>
+          <div class="field">
+            <label for="address">Address</label>
+            <textarea id="address" rows="2" placeholder="Street Address, City, Country"></textarea>
+          </div>
+          <div class="grid-3">
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input type="text" id="phone" placeholder="+91 98765 43210" />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="you@example.com" />
+            </div>
+            <div class="field">
+              <label for="website">Website / Portfolio</label>
+              <input type="text" id="website" placeholder="www.yoursite.com" />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <div class="card-head">
+            <h2>3. Job Experience</h2>
+            <button type="button" class="btn btn-secondary btn-sm" id="btnAddExp">+ Add Experience</button>
+          </div>
+          <div id="experienceList" class="repeater-list"></div>
+        </div>
+
+        <div class="form-card">
+          <div class="card-head">
+            <h2>4. Education</h2>
+            <button type="button" class="btn btn-secondary btn-sm" id="btnAddEdu">+ Add Education</button>
+          </div>
+          <div id="educationList" class="repeater-list"></div>
+        </div>
+
+        <div class="form-card">
+          <div class="card-head">
+            <h2>5. Skills (1&ndash;6 Rating)</h2>
+            <button type="button" class="btn btn-secondary btn-sm" id="btnAddSkill">+ Add Skill</button>
+          </div>
+          <div id="skillsList" class="repeater-list skills-editor-grid"></div>
+        </div>
+
+        <div class="form-card">
+          <div class="card-head">
+            <h2>6. Languages</h2>
+          </div>
+          <div class="interest-input-row">
+            <input type="text" id="languageInput" placeholder="Type a language (e.g. English) and press Enter" />
+            <button type="button" class="btn btn-secondary btn-sm" id="btnAddLanguage">Add</button>
+          </div>
+          <div id="languagesList" class="tags-wrap"></div>
+        </div>
+
+        <div class="form-card">
+          <div class="card-head">
+            <h2>7. References</h2>
+            <button type="button" class="btn btn-secondary btn-sm" id="btnAddRef">+ Add Reference</button>
+          </div>
+          <div id="referenceList" class="repeater-list"></div>
+        </div>
+
+        <div class="form-card">
+          <div class="card-head">
+            <h2>8. Interests / Hobbies</h2>
+          </div>
+          <div class="interest-input-row">
+            <input type="text" id="interestInput" placeholder="Type an interest (e.g. Travelling) and press Enter" />
+            <button type="button" class="btn btn-secondary btn-sm" id="btnAddInterest">Add</button>
+          </div>
+          <div id="interestsList" class="tags-wrap"></div>
+        </div>
+
+        <div class="form-footer-cta">
+          <button type="button" class="btn btn-primary btn-lg" id="btnGenerateBottom">
+            Save &amp; Open Ready Resume Page &rarr;
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Right Panel: Live Preview & Standalone Ready A4 Page -->
+    <section class="preview-pane" id="previewPane">
+      <div class="preview-toolbar no-print">
+        <div class="preview-meta">
+          <span class="status-dot"></span>
+          <span>Live A4 Preview</span>
+          <span class="fit-badge" id="fitBadge">Fits 1 A4 Page</span>
+        </div>
+        <div class="preview-tools">
+          <button type="button" class="btn btn-ghost btn-sm" id="btnPrintPreview">Print / Save PDF</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="btnCopyShareLink">Copy Share Link</button>
+        </div>
+      </div>
+
+      <div class="sheet-stage" id="sheetStage">
+        <div class="sheet-scaler" id="sheetScaler">
+          <article class="resume-sheet" id="resumeSheet" aria-label="Formatted Resume"></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Saved Resumes Modal -->
+  <div class="modal-backdrop no-print" id="savedModal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Saved Resume Pages</h3>
+        <button type="button" class="btn btn-ghost btn-sm" id="btnCloseModal">&times;</button>
+      </div>
+      <p class="hint">Anyone&rsquo;s saved resume page can be opened, shared, or printed.</p>
+      <div id="savedResumesList" class="saved-list"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast no-print" id="toast" hidden></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
